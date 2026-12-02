@@ -1,8 +1,15 @@
-# 🎙️ Gacha Mod Voice — русская озвучка для гача-игр
+## 🎙️ Gacha Mod Voice русская озвучка для гача-игр
 
-Русификатор с нейросетевой озвучкой для Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Arknights: Endfield и Neverness to Everness.
+Проект добавляет полноценную русскую озвучку в популярные гача-игры. Сюжетные сцены, диалоги и катсцены обретают голоса благодаря нейросетевому дубляжу.
 
-Мод заменяет оригинальные звуковые файлы игры на русскую озвучку: переозвучены катсцены, диалоги и сюжетные сцены. Работает на ПК и Android (для установки требуется компьютер)
+**Особенности:**
+- 🎭 На выбор: закадровая озвучка или дубляж.
+- 📖 Озвучены сюжет, диалоги и катсцены.
+- 💻 Поддержка ПК и Android (установка Android-версии требует компьютера).
+
+**Поддерживаемые игры:**
+
+Genshin Impact · Honkai: Star Rail · Zenless Zone Zero · Arknights: Endfield · Neverness to Everness
 
 <a href="https://github.com/Kramar1337/GachaModVoice/releases">
   <img src="https://github.com/Kramar1337/GachaModVoice/blob/main/gmv.jpg" alt="Русская озвучка гача-игр — GachaModVoice" width="480" height="270">
