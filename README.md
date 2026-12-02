@@ -2,7 +2,7 @@
 
 Русификатор с нейросетевой озвучкой для Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Arknights: Endfield и Neverness to Everness.
 
-Мод заменяет оригинальные звуковые файлы игры на русскую озвучку: переозвучены катсцены, диалоги и сюжетные сцены. Работает на ПК через собственный лаунчер, а для некоторых игр и на Android (для установки требуется компьютер)
+Мод заменяет оригинальные звуковые файлы игры на русскую озвучку: переозвучены катсцены, диалоги и сюжетные сцены. Работает на ПК и Android (для установки требуется компьютер)
 
 <a href="https://github.com/Kramar1337/GachaModVoice/releases">
   <img src="https://github.com/Kramar1337/GachaModVoice/blob/main/gmv.jpg" alt="Русская озвучка гача-игр — GachaModVoice" width="480" height="270">
