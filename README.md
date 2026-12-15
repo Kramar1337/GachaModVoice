@@ -169,9 +169,9 @@ Genshin Impact · Honkai: Star Rail · Zenless Zone Zero · Arknights: Endfield 
 | Arknights: Endfield | ✅ [Готово](https://www.youtube.com/watch?v=ivPULyW8lEM) |
 | Honkai: Star Rail | ✅ [Готово](https://www.youtube.com/watch?v=wsbWhdWEYKg) |
 | Zenless Zone Zero | ✅ [Готово](https://www.youtube.com/watch?v=OBHy97YlnMo) |
-| Wuthering Waves | 🔜 Patch 4.0 |
-| Silver Palace | 🔜 [14 декабря 2026](https://www.youtube.com/@SilverPalace-Official/videos) |
+| Silver Palace | ✅ Готово |
 | Ananta | 🔜 [15 января 2027](https://www.youtube.com/@Ananta_Game/videos) |
+| Wuthering Waves | 🔜 Patch 4.1 |
 | Wang Yue | 🔜 [Ждём 2027](https://www.youtube.com/results?search_query=Wang+Yue) |
 | Varsapura | 🔜 [Ждём 2027](https://www.youtube.com/@Varsapura) |
 
