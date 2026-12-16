@@ -9,7 +9,7 @@
 
 **Поддерживаемые игры:**
 
-Genshin Impact · Honkai: Star Rail · Zenless Zone Zero · Arknights: Endfield · Neverness to Everness
+Genshin Impact · Honkai: Star Rail · Zenless Zone Zero · Arknights: Endfield · Neverness to Everness · Silver Palace
 
 <a href="https://github.com/Kramar1337/GachaModVoice/releases">
   <img src="https://github.com/Kramar1337/GachaModVoice/blob/main/gmv.jpg" alt="Русская озвучка гача-игр — GachaModVoice" width="480" height="270">
