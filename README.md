@@ -94,11 +94,12 @@ Genshin Impact · Honkai: Star Rail · Zenless Zone Zero · Arknights: Endfield 
 
 ### 🎧 Игры на Unreal Engine
 
-А тут уже лезет в память. *Кроме игры Silver Palace(у игры нет проверки файлов)
+А тут уже лезет в память.
 
 | Игры на Unreal Engine |
 |------|
 | Neverness to Everness |
+| Silver Palace |
 | Wuthering Waves |
 
 
